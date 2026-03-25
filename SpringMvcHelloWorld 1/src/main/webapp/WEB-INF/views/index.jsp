@@ -4,93 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HISSI | Beauty Products</title>
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
-<style>
-body {
-    font-family: 'Montserrat', sans-serif;
-    background: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)),
-    url('https://cdn.britannica.com/35/222035-050-C68AD682/makeup-cosmetics.jpg') no-repeat center center fixed;
-    background-size: cover;
-    color: #333;
-}
-.header {
-    padding: 60px 20px;
-    background: linear-gradient(90deg, #F39EB6, #F7D6E0);
-    color: white;
-}
-
-.header h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: 3rem;
-}
-
-.header p {
-    font-style: italic;
-}
-.search-btn {
-    background: #F39EB6;
-    border: 2px solid #F39EB6;
-    color: white;
-    font-weight: bold;
-}
-
-.search-btn:hover {
-    background: #f76291;
-}
-.navbar-custom .nav-link {
-    color: #F39EB6 !important;
-    font-weight: 600;
-}
-
-.navbar-custom .nav-link:hover {
-    background: #F39EB6;
-    color: white !important;
-    border-radius: 20px;
-}
-h2, h3 {
-    font-family: 'Playfair Display', serif;
-    color: #F39EB6;
-}
-.product-card {
-    border-radius: 15px;
-    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-    transition: 0.3s;
-}
-
-.product-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
-}
-
-.product-card img {
-    height: 220px;
-    object-fit: cover;
-    border-radius: 10px;
-}
-.view-all-btn {
-    background-color: #F39EB6;
-    color: white;
-    font-weight: 600;
-    border-radius: 25px;
-}
-
-.view-all-btn:hover {
-    background-color: #C2185B;
-    color: white;
-}
-.footer {
-    background: #F39EB6;
-    color: white;
-    padding: 40px;
-}
-
-.footer a {
-    color: white;
-}
-</style>
-
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/resources/style.css">
 </head>
 
 <body>
@@ -117,9 +32,11 @@ h2, h3 {
             <li class="nav-item"><a class="nav-link px-3" href="Brands.html">Brands</a></li>
             <li class="nav-item"><a class="nav-link px-3" href="aboutus.html">About Us</a></li>
             <li class="nav-item"><a class="nav-link px-3" href="contact.html">Contact</a></li>
-            <li class="nav-item"><a class="nav-link px-3" href="registration.html">Register</a></li>
-            <li class="nav-item">
-            <a class="nav-link px-3" href="login.html">Login</a>
+            <div class="nav-right">
+            <a class="btn btnPrimary" href="${pageContext.request.contextPath}/register">Register</a>
+            <br>
+            <a class="btn btnPrimary" href="${pageContext.request.contextPath}/User">Login</a>
+        </div>
             </li>
         </ul>
     </div>
