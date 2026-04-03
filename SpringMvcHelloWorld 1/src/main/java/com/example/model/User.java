@@ -1,15 +1,43 @@
 package com.example.model;
 
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Pattern;
+
 public class User {
+
+    private Long id;
+
+    @NotBlank(message = "Name is required")
     private String name;
-    private String password;
+
+    @NotBlank(message = "Email is required")
+    @Email(message = "Email must be a valid email address")
+    private String email;
+
+    @NotBlank(message = "Contact number is required")
+    @Pattern(regexp = "\\d{10}", message = "Contact number must be 10 digits")
+    private String contactNumber;
+
+    @NotBlank(message = "Position is required")
+    private String position;
 
     public User() {
     }
 
-    public User(String name, String password) {
+    public User(String name, String email, String contactNumber, String position) {
         this.name = name;
-        this.password = password;
+        this.email = email;
+        this.contactNumber = contactNumber;
+        this.position = position;
+    }
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
     }
 
     public String getName() {
@@ -20,60 +48,33 @@ public class User {
         this.name = name;
     }
 
-    public String getPassword() {
-        return password;
+    public String getEmail() {
+        return email;
     }
 
-    public void setPassword(String password) {
-        this.password = password;
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
+    public String getContactNumber() {
+        return contactNumber;
+    }
+
+    public void setContactNumber(String contactNumber) {
+        this.contactNumber = contactNumber;
+    }
+
+    public String getPosition() {
+        return position;
+    }
+
+    public void setPosition(String position) {
+        this.position = position;
+    }
+
+    @Override
+    public String toString() {
+        return "User{id=" + id + ", name='" + name + "', email='" + email +
+                "', contactNumber='" + contactNumber + "', position='" + position + "'}";
     }
 }
-
-// public class User {
-//     private String name;
-//     private String email;
-//     private String contactNumber;
-//     private String position;
-
-//     public User() {
-//     }
-
-//     public User(String name, String email, String contactNumber, String position) {
-//         this.name = name;
-//         this.email = email;
-//         this.contactNumber = contactNumber;
-//         this.position = position;
-//     }
-
-//     public String getName() {
-//         return name;
-//     }
-
-//     public void setName(String name) {
-//         this.name = name;
-//     }
-
-//     public String getEmail() {
-//         return email;
-//     }
-
-//     public void setEmail(String email) {
-//         this.email = email;
-//     }
-
-//     public String getContactNumber() {
-//         return contactNumber;
-//     }
-
-//     public void setContactNumber(String contactNumber) {
-//         this.contactNumber = contactNumber;
-//     }
-
-//     public String getPosition() {
-//         return position;
-//     }
-
-//     public void setPosition(String position) {
-//         this.position = position;
-//     }
-// }

@@ -3,18 +3,14 @@ package com.example.model;
 public class UserLogin {
 
     private String name;
-    private String email;
-    private String contactNumber;
-    private String position;
+    private String password;
 
     public UserLogin() {
     }
 
-    public UserLogin(String name, String email, String contactNumber, String position) {
+    public UserLogin(String name, String password) {
         this.name = name;
-        this.email = email;
-        this.contactNumber = contactNumber;
-        this.position = position;
+        this.password = password;
     }
 
     public String getName() {
@@ -25,27 +21,11 @@ public class UserLogin {
         this.name = name;
     }
 
-    public String getEmail() {
-        return email;
+    public String getPassword() {
+        return password;
     }
 
-    public void setEmail(String email) {
-        this.email = email;
-    }
-
-    public String getContactNumber() {
-        return contactNumber;
-    }
-
-    public void setContactNumber(String contactNumber) {
-        this.contactNumber = contactNumber;
-    }
-
-    public String getPosition() {
-        return position;
-    }
-
-    public void setPosition(String position) {
-        this.position = position;
+    public void setPassword(String password) {
+        this.password = password;
     }
 }
