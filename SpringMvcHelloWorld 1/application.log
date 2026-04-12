@@ -1183,3 +1183,8 @@ java.lang.RuntimeException: User already exists: Arika Maharjan
 2026-04-12 22:12:59 [main] INFO  com.example.dao.UserDAOImpl - User table initialized successfully
 2026-04-12 22:13:00 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
 2026-04-12 22:13:01 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 5524 ms
+2026-04-12 22:16:45 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcher'
+2026-04-12 22:16:47 [main] INFO  com.example.dao.EmployeeDAOImpl - Employee table initialized successfully
+2026-04-12 22:16:47 [main] INFO  com.example.dao.UserDAOImpl - User table initialized successfully
+2026-04-12 22:16:47 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-12 22:16:48 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2847 ms

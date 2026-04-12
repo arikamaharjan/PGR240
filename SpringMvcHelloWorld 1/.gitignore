@@ -14,3 +14,42 @@ RUNNING.txt
 RELEASE-NOTES
 NOTICES
 BUILDING.txt
+# ===== JAVA / MAVEN =====
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# ===== LOGS =====
+*.log
+application.log
+
+# ===== TOMCAT =====
+apache-tomcat-10.1.52/
+temp/
+bin/
+conf/
+lib/
+webapps/
+data/
+
+# ===== BAT / SH SCRIPTS =====
+run.bat
+run.sh
+run_1.bat/
+run 2.bat
+deploy.bat
+
+# ===== IDE =====
+.idea/
+*.iml
+.vscode/
+*.eclipse
+.settings/
+.classpath
+.project
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
