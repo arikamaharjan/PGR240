@@ -1,0 +1,124 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)),
+    url('https://cdn.britannica.com/35/222035-050-C68AD682/makeup-cosmetics.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #333;
+}
+
+.header {
+    padding: 60px 20px;
+    background: linear-gradient(90deg, #F39EB6, #F7D6E0);
+    color: white;
+}
+
+.header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+}
+
+.header p {
+    font-style: italic;
+}
+
+.search-bar {
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.search-bar input {
+    border: none;
+}
+
+.search-btn {
+    background: #F39EB6;
+    border: 2px solid #F39EB6;
+    color: white;
+    font-weight: bold;
+    border-radius: 0 25px 25px 0;
+}
+
+.search-btn:hover {
+    background: #f76291;
+    border-color: #f76291;
+}
+
+.navbar-custom {
+    border-bottom: 2px solid #F39EB6;
+}
+
+.navbar-custom .nav-link {
+    color: #F39EB6 !important;
+    font-weight: 600;
+}
+
+.navbar-custom .nav-link:hover {
+    background: #F39EB6;
+    color: white !important;
+    border-radius: 20px;
+}
+
+h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: #F39EB6;
+}
+
+.product-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+.product-card img {
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product-card h6 {
+    color: #333;
+    margin-top: 15px;
+    flex-grow: 1;
+}
+
+.view-all-btn {
+    background-color: #F39EB6;
+    color: white;
+    font-weight: 600;
+    border-radius: 25px;
+    border: none;
+    padding: 12px 30px;
+    transition: 0.3s;
+}
+
+.view-all-btn:hover {
+    background-color: #C2185B;
+    color: white;
+    transform: scale(1.05);
+}
+
+.footer {
+    background: #F39EB6;
+    color: white;
+    padding: 40px;
+    margin-top: 50px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,16 @@
+target/
+temp/
+work/
+bin/
+conf/
+lib/
+logs/
+idea/
+.vscode/
+run_1.bat/
+SETUP_GUIDE.md
+Spring_MVC_Guide.md
+RUNNING.txt
+RELEASE-NOTES
+NOTICES
+BUILDING.txt
