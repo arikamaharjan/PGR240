@@ -284,12 +284,6 @@ public class EmployeeController {
             return ResponseEntity.status(500).body(response);
         }
     }
-
-    /**
-     * Alternative endpoint for the JSP form's AJAX submission.
-     * URL: POST /api/register
-     * Just calls createEmployee() — kept so the form JavaScript doesn't break.
-     */
     @PostMapping("/api/register")
     @ResponseBody
     public ResponseEntity<?> registerEmployeeApi(

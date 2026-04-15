@@ -11,34 +11,24 @@
             http://www.springframework.org/schema/mvc
             http://www.springframework.org/schema/mvc/spring-mvc.xsd">
 
-    <!-- Scan the 'com.example' package for Spring components (@Controller, @Service, etc.) -->
     <context:component-scan base-package="com.example"/>
-
-    <!-- Enable Spring MVC annotations like @Controller, @RequestMapping, @GetMapping -->
     <mvc:annotation-driven/>
 
-    <!-- JWT auth: protect employee API endpoints. Login is excluded.
+    <!-- Session auth: protect employee registration. Only logged-in users can access. -->
     <mvc:interceptors>
         <mvc:interceptor>
-            <mvc:mapping path="/api/employees"/>
-            <mvc:mapping path="/api/employees/**"/>
-            <mvc:mapping path="/api/register"/>
-            <mvc:exclude-mapping path="/api/auth/**"/>
-            <bean class="com.example.security.JwtAuthInterceptor"/>
-        </mvc:interceptor> -->
-
-        <!-- Session auth: protect employee UI pages. Only logged-in users can access. -->
-        <!-- <mvc:interceptor>
             <mvc:mapping path="/register"/>
             <mvc:mapping path="/register/**"/>
+            <mvc:mapping path="/api/register"/>
+            <mvc:mapping path="/api/employees"/>
+            <mvc:mapping path="/api/employees/**"/>
             <bean class="com.example.security.SessionAuthInterceptor"/>
         </mvc:interceptor>
-    </mvc:interceptors> -->
+    </mvc:interceptors>
 
-    <!-- Serve static resources (CSS, JS, images) from /resources/ URL path -->
     <mvc:resources mapping="/css/**" location="/css/"/>
 
-    <!-- H2 DataSource - file-based database for persistence across restarts -->
+    <!-- H2 DataSource -->
     <bean id="dataSource" class="org.springframework.jdbc.datasource.DriverManagerDataSource">
         <property name="driverClassName" value="org.h2.Driver"/>
         <property name="url" value="jdbc:h2:file:./data/employeedb;AUTO_SERVER=TRUE"/>
@@ -46,12 +36,12 @@
         <property name="password" value=""/>
     </bean>
 
-    <!-- JdbcTemplate - Spring's JDBC helper for executing SQL queries -->
+    <!-- JdbcTemplate -->
     <bean id="jdbcTemplate" class="org.springframework.jdbc.core.JdbcTemplate">
         <constructor-arg ref="dataSource"/>
     </bean>
 
-    <!-- ViewResolver: maps view names returned by Controllers to JSP files -->
+    <!-- ViewResolver -->
     <bean class="org.springframework.web.servlet.view.InternalResourceViewResolver">
         <property name="prefix" value="/WEB-INF/views/"/>
         <property name="suffix" value=".jsp"/>

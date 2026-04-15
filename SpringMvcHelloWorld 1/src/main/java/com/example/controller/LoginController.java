@@ -1,6 +1,5 @@
 package com.example.controller;
 
-import com.example.model.UserLogin;
 import com.example.service.LoginService;
 import jakarta.servlet.http.HttpSession;
 import org.slf4j.Logger;
@@ -20,38 +19,6 @@ public class LoginController {
     @Autowired
     private LoginService loginService;
 
-    @GetMapping("/login")
-    public String showLoginPage() {
-        return "signUpForm";
-    }
-
-    @PostMapping("/login")
-    public String login(@RequestParam("name") String name,
-                        @RequestParam("password") String password,
-                        HttpSession session,
-                        Model model) {
-        boolean success = loginService.login(name, password);
-        
-        if (success) {
-            session.setAttribute("loggedInUser", name);
-            logger.info("Login success, redirecting home: {}", name);
-            return "redirect:/";  // ← goes to HomeController → index.jsp
-        }
-        session.setAttribute("name", name);
-        model.addAttribute("errorMessage", "Invalid name or password");
-        return "redirect:/";
-    }
-
-    @GetMapping("/logout")
-    public String logout(HttpSession session) {
-        String name = (String) session.getAttribute("loggedInUser");
-        if (name != null) {
-            loginService.logout(name);
-        }
-        session.invalidate();
-        return "redirect:/login";  // ← fix: was "redirect:/"
-    }
-
     @GetMapping("/signup")
     public String showSignupForm() {
         return "signUpForm";
@@ -63,14 +30,45 @@ public class LoginController {
             @RequestParam("password") String password,
             Model model) {
         try {
-            UserLogin userLogin = loginService.register(name, password);
-            logger.info("User signed up: name={}", name);
-            model.addAttribute("userLogin", userLogin);
-            return "loginForm";  // shows registration summary
+            loginService.register(name, password);
+            logger.info("User registered: {}", name);
+            return "redirect:/login";
         } catch (Exception e) {
-            logger.error("Error during signup: {}", e.getMessage(), e);
-            model.addAttribute("errorMessage", "Signup failed. Please try again.");
+            logger.error("Signup failed: {}", e.getMessage(), e);
+            model.addAttribute("errorMessage", "Signup failed. Username may already exist.");
             return "signUpForm";
         }
+    }
+
+    @GetMapping("/login")
+    public String showLoginPage() {
+        return "loginForm";
+    }
+
+    @PostMapping("/login")
+    public String login(
+            @RequestParam("name") String name,
+            @RequestParam("password") String password,
+            HttpSession session,
+            Model model) {
+        boolean success = loginService.login(name, password);
+        if (success) {
+            session.setAttribute("loggedInUser", name);
+            logger.info("Login success: {}", name);
+            return "redirect:/register";
+        }
+        model.addAttribute("errorMessage", "Invalid username or password.");
+        return "loginForm";
+    }
+
+    @GetMapping("/logout")
+    public String logout(HttpSession session) {
+        String name = (String) session.getAttribute("loggedInUser");
+        if (name != null) {
+            loginService.logout(name);
+            logger.info("User logged out: {}", name);
+        }
+        session.invalidate();
+        return "redirect:/login";
     }
 }
