@@ -341,7 +341,8 @@ void allFieldsBlank_shouldProduceMultipleViolations() {
 }
 ```
 
-When every field is blank, we expect at least 4 violations — one `@NotBlank` failure per
+
+s blank, we expect at least 4 violations — one `@NotBlank` failure per
 field, plus additional violations for `@Email` and `@Pattern` on those fields.
 
 ### 4.4 Full List of Tests (10 Total)

@@ -1188,3 +1188,217 @@ java.lang.RuntimeException: User already exists: Arika Maharjan
 2026-04-12 22:16:47 [main] INFO  com.example.dao.UserDAOImpl - User table initialized successfully
 2026-04-12 22:16:47 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
 2026-04-12 22:16:48 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2847 ms
+2026-04-20 06:41:41 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 06:41:55 [main] INFO  i.g.c.config.GatlingConfiguration$ - Gatling will try to load 'gatling.conf' config file as ClassLoader resource.
+2026-04-20 06:41:55 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+2026-04-20 06:41:59 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initializing
+2026-04-20 06:41:59 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.stats.writer.LogFileDataWriter - Initializing
+2026-04-20 06:41:59 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initialized
+2026-04-20 06:41:59 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.stats.writer.LogFileDataWriter - Initialized
+2026-04-20 06:41:59 [gatling-1-2] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:42:00 [gatling-1-3] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:42:01 [gatling-1-4] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:42:02 [gatling-1-5] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:42:03 [gatling-1-6] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:42:04 [gatling-1-7] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:42:05 [gatling-1-8] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:42:06 [gatling-1-9] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:42:07 [gatling-1-10] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:42:08 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.c.c.inject.open.OpenWorkload - Scenario io.gatling.core.scenario.Scenario@3a25bb19 has finished injecting
+2026-04-20 06:42:08 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.core.controller.inject.Injector - All scenarios have finished injecting
+2026-04-20 06:42:08 [gatling-1-11] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:42:08 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - All users of scenario Register Employee are stopped
+2026-04-20 06:42:08 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - Stopping
+2026-04-20 06:42:08 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.gatling.core.controller.Controller - Injector has stopped, initiating graceful stop
+2026-04-20 06:42:08 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  akka.actor.CoordinatedShutdown - Running CoordinatedShutdown with reason [ActorSystemTerminateReason]
+2026-04-20 06:42:08 [main] INFO  i.g.charts.stats.LogFileReader$ - Collected List(C:\Users\Arika\Downloads\SpringMvcHelloWorld 1 2 3\PGR240-Week4\SpringMvcHelloWorld 1\target\gatling\employeeformsimulation-20260420005658545\simulation.log) from employeeformsimulation-20260420005658545
+2026-04-20 06:42:08 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass
+2026-04-20 06:42:08 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass done: read 53 lines
+2026-04-20 06:42:08 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass
+2026-04-20 06:42:08 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass: read 53 lines
+2026-04-20 06:44:23 [main] INFO  i.g.c.config.GatlingConfiguration$ - Gatling will try to load 'gatling.conf' config file as ClassLoader resource.
+2026-04-20 06:44:24 [GatlingSystem-akka.actor.default-dispatcher-4] INFO  akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+2026-04-20 06:44:26 [GatlingSystem-akka.actor.default-dispatcher-4] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initializing
+2026-04-20 06:44:26 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.stats.writer.LogFileDataWriter - Initializing
+2026-04-20 06:44:26 [GatlingSystem-akka.actor.default-dispatcher-4] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initialized
+2026-04-20 06:44:26 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.stats.writer.LogFileDataWriter - Initialized
+2026-04-20 06:44:26 [gatling-1-2] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:44:27 [gatling-1-3] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:44:28 [gatling-1-4] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:44:29 [gatling-1-5] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:44:30 [gatling-1-6] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:44:31 [gatling-1-7] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:44:32 [gatling-1-8] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:44:33 [gatling-1-9] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:44:34 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.c.inject.open.OpenWorkload - Scenario io.gatling.core.scenario.Scenario@291397e3 has finished injecting
+2026-04-20 06:44:34 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - All scenarios have finished injecting
+2026-04-20 06:44:34 [gatling-1-10] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:44:35 [gatling-1-11] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:44:35 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.core.controller.inject.Injector - All users of scenario Register Employee are stopped
+2026-04-20 06:44:35 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.core.controller.inject.Injector - Stopping
+2026-04-20 06:44:35 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.gatling.core.controller.Controller - Injector has stopped, initiating graceful stop
+2026-04-20 06:44:35 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  akka.actor.CoordinatedShutdown - Running CoordinatedShutdown with reason [ActorSystemTerminateReason]
+2026-04-20 06:44:35 [main] INFO  i.g.charts.stats.LogFileReader$ - Collected List(C:\Users\Arika\Downloads\SpringMvcHelloWorld 1 2 3\PGR240-Week4\SpringMvcHelloWorld 1\target\gatling\employeeformsimulation-20260420005925876\simulation.log) from employeeformsimulation-20260420005925876
+2026-04-20 06:44:35 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass
+2026-04-20 06:44:35 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass done: read 53 lines
+2026-04-20 06:44:35 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass
+2026-04-20 06:44:35 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass: read 53 lines
+2026-04-20 06:44:58 [main] INFO  i.g.c.config.GatlingConfiguration$ - Gatling will try to load 'gatling.conf' config file as ClassLoader resource.
+2026-04-20 06:44:59 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+2026-04-20 06:45:02 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initializing
+2026-04-20 06:45:02 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initializing
+2026-04-20 06:45:02 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initialized
+2026-04-20 06:45:02 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initialized
+2026-04-20 06:45:02 [gatling-1-2] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:45:03 [gatling-1-3] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:45:04 [gatling-1-4] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:45:05 [gatling-1-5] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:45:06 [gatling-1-6] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:45:07 [gatling-1-7] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:45:08 [gatling-1-8] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:45:09 [gatling-1-9] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:45:10 [gatling-1-10] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:45:10 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.c.inject.open.OpenWorkload - Scenario io.gatling.core.scenario.Scenario@430889c5 has finished injecting
+2026-04-20 06:45:10 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.core.controller.inject.Injector - All scenarios have finished injecting
+2026-04-20 06:45:11 [gatling-1-11] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:45:11 [GatlingSystem-akka.actor.default-dispatcher-9] INFO  i.g.core.controller.inject.Injector - All users of scenario Register Employee are stopped
+2026-04-20 06:45:11 [GatlingSystem-akka.actor.default-dispatcher-9] INFO  i.g.core.controller.inject.Injector - Stopping
+2026-04-20 06:45:11 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.gatling.core.controller.Controller - Injector has stopped, initiating graceful stop
+2026-04-20 06:45:11 [GatlingSystem-akka.actor.default-dispatcher-9] INFO  akka.actor.CoordinatedShutdown - Running CoordinatedShutdown with reason [ActorSystemTerminateReason]
+2026-04-20 06:45:11 [main] INFO  i.g.charts.stats.LogFileReader$ - Collected List(C:\Users\Arika\Downloads\SpringMvcHelloWorld 1 2 3\PGR240-Week4\SpringMvcHelloWorld 1\target\gatling\employeeformsimulation-20260420010001998\simulation.log) from employeeformsimulation-20260420010001998
+2026-04-20 06:45:11 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass
+2026-04-20 06:45:11 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass done: read 53 lines
+2026-04-20 06:45:11 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass
+2026-04-20 06:45:11 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass: read 53 lines
+2026-04-20 06:45:41 [main] INFO  i.g.c.config.GatlingConfiguration$ - Gatling will try to load 'gatling.conf' config file as ClassLoader resource.
+2026-04-20 06:45:42 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+2026-04-20 06:45:44 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initializing
+2026-04-20 06:45:44 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initializing
+2026-04-20 06:45:44 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initialized
+2026-04-20 06:45:44 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initialized
+2026-04-20 06:45:44 [gatling-1-2] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:45:45 [gatling-1-3] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:45:46 [gatling-1-4] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:45:47 [gatling-1-5] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:45:48 [gatling-1-6] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:45:49 [gatling-1-7] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:45:50 [gatling-1-8] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:45:51 [gatling-1-9] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:45:52 [gatling-1-10] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:45:52 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.c.inject.open.OpenWorkload - Scenario io.gatling.core.scenario.Scenario@2a98ff83 has finished injecting
+2026-04-20 06:45:52 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - All scenarios have finished injecting
+2026-04-20 06:45:53 [gatling-1-11] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:45:53 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - All users of scenario Register Employee are stopped
+2026-04-20 06:45:53 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - Stopping
+2026-04-20 06:45:53 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.gatling.core.controller.Controller - Injector has stopped, initiating graceful stop
+2026-04-20 06:45:53 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  akka.actor.CoordinatedShutdown - Running CoordinatedShutdown with reason [ActorSystemTerminateReason]
+2026-04-20 06:45:53 [main] INFO  i.g.charts.stats.LogFileReader$ - Collected List(C:\Users\Arika\Downloads\SpringMvcHelloWorld 1 2 3\PGR240-Week4\SpringMvcHelloWorld 1\target\gatling\employeeformsimulation-20260420010043868\simulation.log) from employeeformsimulation-20260420010043868
+2026-04-20 06:45:53 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass
+2026-04-20 06:45:53 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass done: read 53 lines
+2026-04-20 06:45:53 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass
+2026-04-20 06:45:53 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass: read 53 lines
+2026-04-20 06:46:55 [main] INFO  i.g.c.config.GatlingConfiguration$ - Gatling will try to load 'gatling.conf' config file as ClassLoader resource.
+2026-04-20 06:46:55 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+2026-04-20 06:46:58 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initializing
+2026-04-20 06:46:58 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initializing
+2026-04-20 06:46:58 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initialized
+2026-04-20 06:46:58 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initialized
+2026-04-20 06:46:58 [gatling-1-2] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:46:59 [gatling-1-3] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:47:00 [gatling-1-4] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:47:01 [gatling-1-5] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:47:02 [gatling-1-6] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:47:03 [gatling-1-7] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:47:04 [gatling-1-8] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:47:05 [gatling-1-9] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:47:06 [gatling-1-10] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:47:06 [GatlingSystem-akka.actor.default-dispatcher-8] INFO  i.g.c.c.inject.open.OpenWorkload - Scenario io.gatling.core.scenario.Scenario@5a28067e has finished injecting
+2026-04-20 06:47:06 [GatlingSystem-akka.actor.default-dispatcher-8] INFO  i.g.core.controller.inject.Injector - All scenarios have finished injecting
+2026-04-20 06:47:07 [gatling-1-11] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-20 06:47:07 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - All users of scenario Register Employee are stopped
+2026-04-20 06:47:07 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - Stopping
+2026-04-20 06:47:07 [GatlingSystem-akka.actor.default-dispatcher-8] INFO  i.gatling.core.controller.Controller - Injector has stopped, initiating graceful stop
+2026-04-20 06:47:07 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  akka.actor.CoordinatedShutdown - Running CoordinatedShutdown with reason [ActorSystemTerminateReason]
+2026-04-20 06:47:07 [main] INFO  i.g.charts.stats.LogFileReader$ - Collected List(C:\Users\Arika\Downloads\SpringMvcHelloWorld 1 2 3\PGR240-Week4\SpringMvcHelloWorld 1\target\gatling\employeeformsimulation-20260420010157830\simulation.log) from employeeformsimulation-20260420010157830
+2026-04-20 06:47:07 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass
+2026-04-20 06:47:07 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass done: read 53 lines
+2026-04-20 06:47:07 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass
+2026-04-20 06:47:07 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass: read 53 lines
+2026-04-20 06:49:13 [main] INFO  i.g.c.config.GatlingConfiguration$ - Gatling will try to load 'gatling.conf' config file as ClassLoader resource.
+2026-04-20 06:49:14 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+2026-04-20 06:49:16 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initializing
+2026-04-20 06:49:16 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initializing
+2026-04-20 06:49:16 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initialized
+2026-04-20 06:49:16 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initialized
+2026-04-20 06:49:24 [GatlingSystem-akka.actor.default-dispatcher-8] INFO  i.g.c.c.inject.open.OpenWorkload - Scenario io.gatling.core.scenario.Scenario@1e4b6596 has finished injecting
+2026-04-20 06:49:24 [GatlingSystem-akka.actor.default-dispatcher-8] INFO  i.g.core.controller.inject.Injector - All scenarios have finished injecting
+2026-04-20 06:49:25 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - All users of scenario Register Employee are stopped
+2026-04-20 06:49:25 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - Stopping
+2026-04-20 06:49:25 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.gatling.core.controller.Controller - Injector has stopped, initiating graceful stop
+2026-04-20 06:49:25 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  akka.actor.CoordinatedShutdown - Running CoordinatedShutdown with reason [ActorSystemTerminateReason]
+2026-04-20 06:49:25 [main] INFO  i.g.charts.stats.LogFileReader$ - Collected List(C:\Users\Arika\Downloads\SpringMvcHelloWorld 1 2 3\PGR240-Week4\SpringMvcHelloWorld 1\target\gatling\employeeformsimulation-20260420010416052\simulation.log) from employeeformsimulation-20260420010416052
+2026-04-20 06:49:25 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass
+2026-04-20 06:49:25 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass done: read 43 lines
+2026-04-20 06:49:25 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass
+2026-04-20 06:49:25 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass: read 43 lines
+2026-04-20 06:49:38 [main] INFO  i.g.c.config.GatlingConfiguration$ - Gatling will try to load 'gatling.conf' config file as ClassLoader resource.
+2026-04-20 06:49:39 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+2026-04-20 06:49:42 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initializing
+2026-04-20 06:49:42 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initializing
+2026-04-20 06:49:42 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initialized
+2026-04-20 06:49:42 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initialized
+2026-04-20 06:49:50 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.c.c.inject.open.OpenWorkload - Scenario io.gatling.core.scenario.Scenario@3143625 has finished injecting
+2026-04-20 06:49:50 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.core.controller.inject.Injector - All scenarios have finished injecting
+2026-04-20 06:49:51 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.core.controller.inject.Injector - All users of scenario Register Employee are stopped
+2026-04-20 06:49:51 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.core.controller.inject.Injector - Stopping
+2026-04-20 06:49:51 [GatlingSystem-akka.actor.default-dispatcher-9] INFO  i.gatling.core.controller.Controller - Injector has stopped, initiating graceful stop
+2026-04-20 06:49:51 [GatlingSystem-akka.actor.default-dispatcher-9] INFO  akka.actor.CoordinatedShutdown - Running CoordinatedShutdown with reason [ActorSystemTerminateReason]
+2026-04-20 06:49:51 [main] INFO  i.g.charts.stats.LogFileReader$ - Collected List(C:\Users\Arika\Downloads\SpringMvcHelloWorld 1 2 3\PGR240-Week4\SpringMvcHelloWorld 1\target\gatling\employeeformsimulation-20260420010442216\simulation.log) from employeeformsimulation-20260420010442216
+2026-04-20 06:49:51 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass
+2026-04-20 06:49:51 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass done: read 43 lines
+2026-04-20 06:49:51 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass
+2026-04-20 06:49:51 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass: read 43 lines
+2026-04-20 07:42:23 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 07:42:35 [main] INFO  i.g.c.config.GatlingConfiguration$ - Gatling will try to load 'gatling.conf' config file as ClassLoader resource.
+2026-04-20 07:42:36 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+2026-04-20 07:42:38 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initializing
+2026-04-20 07:42:38 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initializing
+2026-04-20 07:42:38 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initialized
+2026-04-20 07:42:38 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initialized
+2026-04-20 07:42:46 [GatlingSystem-akka.actor.default-dispatcher-8] INFO  i.g.c.c.inject.open.OpenWorkload - Scenario io.gatling.core.scenario.Scenario@2dbf773e has finished injecting
+2026-04-20 07:42:46 [GatlingSystem-akka.actor.default-dispatcher-8] INFO  i.g.core.controller.inject.Injector - All scenarios have finished injecting
+2026-04-20 07:42:47 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - All users of scenario Register Employee are stopped
+2026-04-20 07:42:47 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - Stopping
+2026-04-20 07:42:47 [GatlingSystem-akka.actor.default-dispatcher-9] INFO  i.gatling.core.controller.Controller - Injector has stopped, initiating graceful stop
+2026-04-20 07:42:47 [GatlingSystem-akka.actor.default-dispatcher-9] INFO  akka.actor.CoordinatedShutdown - Running CoordinatedShutdown with reason [ActorSystemTerminateReason]
+2026-04-20 07:42:47 [main] INFO  i.g.charts.stats.LogFileReader$ - Collected List(C:\Users\Arika\Downloads\SpringMvcHelloWorld 1 2 3\PGR240-Week4\SpringMvcHelloWorld 1\target\gatling\employeeformsimulation-20260420015737670\simulation.log) from employeeformsimulation-20260420015737670
+2026-04-20 07:42:47 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass
+2026-04-20 07:42:47 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass done: read 53 lines
+2026-04-20 07:42:47 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass
+2026-04-20 07:42:47 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass: read 53 lines
+2026-04-20 07:45:38 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 07:52:28 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 07:52:46 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 07:54:19 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 07:58:23 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 08:02:45 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 08:03:53 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 08:06:39 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 08:08:12 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 08:13:06 [main] INFO  i.g.c.config.GatlingConfiguration$ - Gatling will try to load 'gatling.conf' config file as ClassLoader resource.
+2026-04-20 08:13:06 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+2026-04-20 08:13:08 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initializing
+2026-04-20 08:13:08 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initializing
+2026-04-20 08:13:08 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initialized
+2026-04-20 08:13:09 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initialized
+2026-04-20 08:13:17 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.c.inject.open.OpenWorkload - Scenario io.gatling.core.scenario.Scenario@5544660e has finished injecting
+2026-04-20 08:13:17 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.core.controller.inject.Injector - All scenarios have finished injecting
+2026-04-20 08:13:18 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.core.controller.inject.Injector - All users of scenario Register Employee are stopped
+2026-04-20 08:13:18 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.core.controller.inject.Injector - Stopping
+2026-04-20 08:13:18 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.gatling.core.controller.Controller - Injector has stopped, initiating graceful stop
+2026-04-20 08:13:18 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  akka.actor.CoordinatedShutdown - Running CoordinatedShutdown with reason [ActorSystemTerminateReason]
+2026-04-20 08:13:18 [main] INFO  i.g.charts.stats.LogFileReader$ - Collected List(C:\Users\Arika\Downloads\SpringMvcHelloWorld 1 2 3\PGR240-Week4\SpringMvcHelloWorld 1\target\gatling\employeeformsimulation-20260420022808534\simulation.log) from employeeformsimulation-20260420022808534
+2026-04-20 08:13:18 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass
+2026-04-20 08:13:18 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass done: read 43 lines
+2026-04-20 08:13:18 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass
+2026-04-20 08:13:18 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass: read 43 lines
