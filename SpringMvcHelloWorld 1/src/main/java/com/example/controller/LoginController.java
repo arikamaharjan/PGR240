@@ -20,15 +20,12 @@ public class LoginController {
     private LoginService loginService;
 
     @GetMapping("/signup")
-    public String showSignupForm() {
-        return "signUpForm";
-    }
+    public String showSignupForm() { return "signUpForm"; }
 
     @PostMapping("/signup")
-    public String registerUser(
-            @RequestParam("name") String name,
-            @RequestParam("password") String password,
-            Model model) {
+    public String registerUser(@RequestParam("name") String name,
+                               @RequestParam("password") String password,
+                               Model model) {
         try {
             loginService.register(name, password);
             logger.info("User registered: {}", name);
@@ -41,21 +38,18 @@ public class LoginController {
     }
 
     @GetMapping("/login")
-    public String showLoginPage() {
-        return "loginForm";
-    }
+    public String showLoginPage() { return "loginForm"; }
 
     @PostMapping("/login")
-    public String login(
-            @RequestParam("name") String name,
-            @RequestParam("password") String password,
-            HttpSession session,
-            Model model) {
+    public String login(@RequestParam("name") String name,
+                        @RequestParam("password") String password,
+                        HttpSession session,
+                        Model model) {
         boolean success = loginService.login(name, password);
         if (success) {
             session.setAttribute("loggedInUser", name);
             logger.info("Login success: {}", name);
-            return "redirect:/register";
+            return "redirect:/dashboard";
         }
         model.addAttribute("errorMessage", "Invalid username or password.");
         return "loginForm";
@@ -64,10 +58,7 @@ public class LoginController {
     @GetMapping("/logout")
     public String logout(HttpSession session) {
         String name = (String) session.getAttribute("loggedInUser");
-        if (name != null) {
-            loginService.logout(name);
-            logger.info("User logged out: {}", name);
-        }
+        if (name != null) { loginService.logout(name); logger.info("User logged out: {}", name); }
         session.invalidate();
         return "redirect:/login";
     }
